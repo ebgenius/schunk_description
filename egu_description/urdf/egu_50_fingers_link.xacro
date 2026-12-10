@@ -20,7 +20,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/gripper_base_link_left.${meshType}" />
+          <mesh filename="package://egu_description/meshes/gripper_base_link_left.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -41,7 +41,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/gripper_base_link_right.${meshType}" />
+          <mesh filename="package://egu_description/meshes/gripper_base_link_right.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -62,7 +62,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/gripper_finger_down.${meshType}" />
+          <mesh filename="package://egu_description/meshes/gripper_finger_down.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -83,7 +83,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/gripper_finger_up.${meshType}" />
+          <mesh filename="package://egu_description/meshes/gripper_finger_up.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -104,7 +104,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/symbol_2_left.${meshType}" />
+          <mesh filename="package://egu_description/meshes/symbol_2_left.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -125,7 +125,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/symbol_2_right.${meshType}" />
+          <mesh filename="package://egu_description/meshes/symbol_2_right.glb" />
         </geometry>
         <material name="light_blue" />
       </visual>
@@ -146,7 +146,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/screw_1.${meshType}" />
+          <mesh filename="package://egu_description/meshes/screw_1.glb" />
         </geometry>
         <material name="grey" />
       </visual>
@@ -166,7 +166,7 @@
       </inertial>
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
-        <geometry> <mesh filename="package://egu_description/meshes/screw_2.${meshType}" />
+        <geometry> <mesh filename="package://egu_description/meshes/screw_2.glb" />
         </geometry>
         <material name="grey" />
       </visual>
@@ -187,7 +187,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/screw_3.${meshType}" />
+          <mesh filename="package://egu_description/meshes/screw_3.glb" />
         </geometry>
         <material name="grey" />
       </visual>
@@ -208,7 +208,7 @@
       <visual>
         <origin xyz="0 0 0" rpy="0 0 0" />
         <geometry>
-          <mesh filename="package://egu_description/meshes/screw_4.${meshType}" />
+          <mesh filename="package://egu_description/meshes/screw_4.glb" />
         </geometry>
         <material name="grey" />
       </visual>

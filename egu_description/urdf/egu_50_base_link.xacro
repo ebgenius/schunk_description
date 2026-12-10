@@ -29,7 +29,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://egu_description/meshes/base_link.${meshType}" />
+            filename="package://egu_description/meshes/base_link.glb" />
         </geometry>
         <material name="light_blue_1" />
       </visual>
@@ -65,7 +65,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://egu_description/meshes/symbol_1_left.${meshType}" />
+            filename="package://egu_description/meshes/symbol_1_left.glb" />
         </geometry>
         <material name="light_blue_1" />
       </visual>
@@ -101,7 +101,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://egu_description/meshes/symbol_1_right.${meshType}" />
+            filename="package://egu_description/meshes/symbol_1_right.glb" />
         </geometry>
         <material name="light_blue_1" />
       </visual>
@@ -138,7 +138,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://egu_description/meshes/translational_left.${meshType}" />
+            filename="package://egu_description/meshes/translational_left.glb" />
         </geometry>
         <material name="light_grey" />
       </visual>
@@ -175,7 +175,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://egu_description/meshes/translational_right.${meshType}" />
+            filename="package://egu_description/meshes/translational_right.glb" />
         </geometry>
         <material name="light_grey" />
       </visual>

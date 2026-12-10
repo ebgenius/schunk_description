@@ -25,7 +25,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/fingers_base_link_left.${meshType}" />
+          filename="package://egu_description/meshes/fingers_base_link_left.glb" />
       </geometry>
       <material
         name="">
@@ -66,7 +66,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/finger_link_left.${meshType}" />
+          filename="package://egu_description/meshes/finger_link_left.glb" />
       </geometry>
       <material
         name="">
@@ -107,7 +107,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/fingers_base_link_right.${meshType}" />
+          filename="package://egu_description/meshes/fingers_base_link_right.glb" />
       </geometry>
       <material
         name="">
@@ -148,7 +148,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/finger_link_right.${meshType}" />
+          filename="package://egu_description/meshes/finger_link_right.glb" />
       </geometry>
       <material
         name="">
@@ -189,7 +189,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/screw_1.${meshType}" />
+          filename="package://egu_description/meshes/screw_1.glb" />
       </geometry>
       <material
         name="">
@@ -230,7 +230,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/screw_2.${meshType}" />
+          filename="package://egu_description/meshes/screw_2.glb" />
       </geometry>
       <material
         name="">
@@ -271,7 +271,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/screw_3.${meshType}" />
+          filename="package://egu_description/meshes/screw_3.glb" />
       </geometry>
       <material
         name="">
@@ -312,7 +312,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/screw_4.${meshType}" />
+          filename="package://egu_description/meshes/screw_4.glb" />
       </geometry>
       <material
         name="">
@@ -353,7 +353,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/symbol_2_left.${meshType}" />
+          filename="package://egu_description/meshes/symbol_2_left.glb" />
       </geometry>
       <material
         name="">
@@ -394,7 +394,7 @@
         rpy="0 0 0" />
       <geometry>
         <mesh
-          filename="package://egu_description/meshes/symbol_2_right.${meshType}" />
+          filename="package://egu_description/meshes/symbol_2_right.glb" />
       </geometry>
       <material
         name="">

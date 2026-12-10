@@ -25,7 +25,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://pzn_plus_description/meshes/pzn_plus_base.${meshType}" />
+            filename="package://pzn_plus_description/meshes/pzn_plus_base.glb" />
         </geometry>
         <material
           name="">
@@ -65,7 +65,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://pzn_plus_description/meshes/pzn_plus_trans.${meshType}" />
+            filename="package://pzn_plus_description/meshes/pzn_plus_trans.glb" />
         </geometry>
         <material
           name="">
@@ -105,7 +105,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://pzn_plus_description/meshes/pzn_plus_trans.${meshType}" />
+            filename="package://pzn_plus_description/meshes/pzn_plus_trans.glb" />
         </geometry>
         <material
           name="">
@@ -145,7 +145,7 @@
           rpy="0 0 0" />
         <geometry>
           <mesh
-            filename="package://pzn_plus_description/meshes/pzn_plus_trans.${meshType}" />
+            filename="package://pzn_plus_description/meshes/pzn_plus_trans.glb" />
         </geometry>
         <material
           name="">

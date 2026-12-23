@@ -61,6 +61,10 @@ To replace the fingers on the EGU 50 model, follow the steps below:
      ```
 
 ![Incorrect Orientation of egu_50_fingers_version2_link.xacro in Gazebo](doc/EGU_50_misaligned.jpg)
+
+6. **Moving the Tool Centre Point**:
+   - The `${prefix_1}_tcp` link sits where the supplied fingers end. In the `egu_50.xacro` file, set the `origin` of `${prefix_1}_tcp_joint` to the point between your own fingertips.
+
 ## Enabling Mimic Joint Functionality in Gazebo
 
 The package utilizes the MimicJointPlugin for Gazebo to enable the mimic joint functionality. To activate this feature:

@@ -45,5 +45,14 @@
           <axis  xyz="0 0 0" />
         </joint>
 
+        <!-- Tool centre point: on the axis, where these finger blanks end.
+             z points out of the gripper. Measured on this model: with other fingers, move it to theirs. -->
+        <link name="${prefix_1}_tcp" />
+        <joint name="${prefix_1}_tcp_joint" type="fixed">
+          <origin xyz="0 0 0.0672" rpy="0 0 0" />
+          <parent link="${prefix_1}_base_link" />
+          <child link="${prefix_1}_tcp" />
+        </joint>
+
     </xacro:macro>
 </robot>

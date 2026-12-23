@@ -23,6 +23,14 @@
         </joint>
 -->
 
+        <!-- Tool centre point: on the axis, where the bare jaws end; the jaws move along y.
+             z points out of the gripper. Measured on this model: with other fingers, move it to theirs. -->
+        <link name="${prefix_1}_tcp" />
+        <joint name="${prefix_1}_tcp_joint" type="fixed">
+          <origin xyz="0 0 0.1359" rpy="0 0 ${-pi/2}" />
+          <parent link="${prefix_1}_base_link" />
+          <child link="${prefix_1}_tcp" />
+        </joint>
 
     </xacro:macro>
 </robot>
